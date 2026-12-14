@@ -1,0 +1,7 @@
+dataset,city,role,n,latitude,longitude
+train,Philadelphia,pickup,946,39.22317,-72.9671
+train,Philadelphia,delivery,959,39.22317,-72.9671
+train,Philadelphia,either,1905,39.22317,-72.9671
+validation,Philadelphia,pickup,229,39.22317,-72.9671
+validation,Philadelphia,delivery,232,39.22317,-72.9671
+validation,Philadelphia,either,461,39.22317,-72.9671

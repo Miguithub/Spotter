@@ -1,0 +1,13 @@
+dataset,load_id,coordinate_role,pickup,delivery,latitude,longitude,distance,date
+train,TR-000003,pickup,Philadelphia,Green Bay,39.22317,-72.9671,967.8,2025-01-01
+train,TR-000070,pickup,Philadelphia,Mobile,39.22317,-72.9671,1186.8,2025-01-01
+train,TR-000071,pickup,Philadelphia,Memphis,39.22317,-72.9671,1125.0,2025-01-01
+train,TR-000002,delivery,Richmond,Philadelphia,39.22317,-72.9671,280.5,2025-01-01
+train,TR-000054,delivery,Lexington,Philadelphia,39.22317,-72.9671,820.5,2025-01-01
+train,TR-000060,delivery,Albany,Philadelphia,39.22317,-72.9671,427.1,2025-01-01
+validation,TE-000018,pickup,Philadelphia,Shreveport,39.22317,-72.9671,1356.4,2025-11-01
+validation,TE-000102,pickup,Philadelphia,Hartford,39.22317,-72.9671,70.0,2025-11-01
+validation,TE-000352,pickup,Philadelphia,St. Louis,39.22317,-72.9671,1072.1,2025-11-02
+validation,TE-000012,delivery,Birmingham,Philadelphia,39.22317,-72.9671,1014.8,2025-11-01
+validation,TE-000141,delivery,Houston,Philadelphia,39.22317,-72.9671,1569.8,2025-11-01
+validation,TE-000192,delivery,Chattanooga,Philadelphia,39.22317,-72.9671,974.4,2025-11-01

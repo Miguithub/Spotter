@@ -1,0 +1,9 @@
+city,supplied_latitude,supplied_longitude,mapped_known_city,pickup_count,delivery_count
+Allentown,40.01684,-73.80889,New York,90,81
+Charlotte,34.65272,-81.47202,Savannah,88,88
+Chicago,40.512,-86.86737,Dayton,75,104
+Jackson,32.07771,-90.92587,New Orleans,118,75
+Knoxville,36.25725,-86.02539,Cincinnati,93,77
+Laredo,25.5,-97.22681,Corpus Christi,89,106
+Norfolk,37.12278,-75.87106,Richmond,88,84
+San Diego,32.00929,-116.89598,Bakersfield,84,107

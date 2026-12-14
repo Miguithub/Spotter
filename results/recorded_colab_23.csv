@@ -1,0 +1,7 @@
+Model,May–Jun control,Jul–Aug selection,Sep–Oct comparison
+Smooth + route + residual,195.8440,101.6750,96.6470
+M5 + residual,195.9660,101.9390,97.0070
+Smooth + route,195.6810,102.0610,96.9810
+M4 spline + residual,195.8600,102.2740,97.7220
+M5 (M4 spline + route),195.6440,102.5210,97.4720
+Baseline,206.1840,222.7310,229.0970

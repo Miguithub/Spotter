@@ -1,0 +1,4 @@
+fold,train_n,test_n,train_start,train_end,test_start,test_end
+May-Jun control,19110,9696,2025-01-01,2025-04-30,2025-05-01,2025-06-30
+Jul-Aug selection,28806,9671,2025-01-01,2025-06-30,2025-07-01,2025-08-31
+Sep-Oct comparison,38477,9523,2025-01-01,2025-08-31,2025-09-01,2025-10-31

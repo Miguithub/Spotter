@@ -1,0 +1,13 @@
+anomaly,dataset,count,denominator,percentage,evidence,final_pipeline_handling,source_cells_zero_based
+Negative weights,train,292,48000,0.6083333333333333,Physically implausible sign; magnitudes resemble positive-weight distribution,"abs(weight), treated as a sign-entry hypothesis","11,14,15,63"
+Missing weights,train,300,48000,0.625,Missing values are distinct from negative values,"Equipment median on fitting data, then global fitting median","11,63"
+Missing market_index,train,374,48000,0.7791666666666667,Additional missing signal; absent in December inputs,Excluded from final model,"11,46,61"
+Philadelphia coordinate discrepancy,train,1905,48000,3.96875,"39.22317,-72.96710 versus US DOT geographic reference 39.95,-75.16; reused city-level value",Coordinates and distance unchanged; coordinates used only for unknown-city nearest-neighbor fallback,"17,20,41,63"
+Negative weights,validation,145,12000,1.2083333333333333,Physically implausible sign; magnitudes resemble positive-weight distribution,"abs(weight), treated as a sign-entry hypothesis","11,14,15,63"
+Missing weights,validation,165,12000,1.375,Missing values are distinct from negative values,"Equipment median on fitting data, then global fitting median","11,63"
+Missing market_index,validation,249,12000,2.075,Additional missing signal; absent in December inputs,Excluded from final model,"11,46,61"
+Philadelphia coordinate discrepancy,validation,461,12000,3.841666666666667,"39.22317,-72.96710 versus US DOT geographic reference 39.95,-75.16; reused city-level value",Coordinates and distance unchanged; coordinates used only for unknown-city nearest-neighbor fallback,"17,20,41,63"
+Distance / coordinate-based straight line >1.5,train,214,48000,0.44583333333333336,"A diagnostic flag, not proof of a wrong road distance; coordinates themselves are displaced",Keep original distances and all rows,"17,18,20,63"
+Rate per mile >5,train,317,48000,0.6604166666666667,High-rate tail,Keep all rows; robust log model,"22,24,63"
+Rate per mile <1,train,329,48000,0.6854166666666667,Low-rate tail,Keep all rows; robust log model,"22,24,63"
+At least one unseen city,validation,1447,12000,12.058333333333334,Eight unseen cities; location generalization is required,Nearest known city using supplied coordinates,"56,58"
