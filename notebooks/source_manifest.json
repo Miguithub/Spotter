@@ -1,0 +1,27 @@
+[
+  {
+    "stage": 0,
+    "source_url": "https://colab.research.google.com/drive/1GChx376Iw47jmLkLusZEJ0_oV4UiWTfk",
+    "sha256": "569365d3d0c7d95c48a5b6c5e7e2138937b11981cd3416c91bb5b8008be6967f"
+  },
+  {
+    "stage": 1,
+    "source_url": "https://colab.research.google.com/drive/1h6o2wmTcbHi4OY1ezDLX5DFnjU2KBo25",
+    "sha256": "935e24a7ae3ec749ea1da0359ac948f79a35a4d1baa314cf7e70b88cd8461973"
+  },
+  {
+    "stage": 2,
+    "source_url": "https://colab.research.google.com/drive/1MgBpUulYJQg6aqrA_wSuQp9S37aiugVh",
+    "sha256": "2e38825353dca98e2f99b668d937b0542b761f944db3e532e5911ba610da0927"
+  },
+  {
+    "stage": 3,
+    "source_url": "https://colab.research.google.com/drive/1KgDBSMTxbxBnjf4a1Cu_DpYmnQmiYsQW",
+    "sha256": "8b38c2ac455aca1e86129c340fa4ab8df75eaf523e22f8030deafe7c4c9e8b20"
+  },
+  {
+    "stage": 4,
+    "source_url": "https://colab.research.google.com/drive/1_v3yGu_TWs_zur0FDCZJ_tuGlDlX-DXa",
+    "sha256": "f64d2d3b44c75c83e6da1790a88be19be7703a8406abfae616b69bcf208788c4"
+  }
+]
